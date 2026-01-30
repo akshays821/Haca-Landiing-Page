@@ -1,6 +1,6 @@
 # Haris&Co. Clone
 
-This is a React JS application built with Vite and Tailwind CSS, replicating the Haris&Co. landing page.
+This is a React JS application built with Vite and Tailwind CSS, referring the figma design of Haris&Co. landing page Optimized for both small screens and big screens
 
 ## Tech Stack
 - React JS (Vite)
