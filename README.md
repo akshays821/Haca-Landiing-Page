@@ -38,6 +38,6 @@ This is a React JS application built with Vite and Tailwind CSS, replicating the
 -   `/src/data`: Dummy data files
 
 ## Note
--   Images are sourced from Unsplash.
+
 -   Videos are embedded YouTube iframes.
--   "No node_modules" requirement means you should exclude the folder when zipping for submission.
+  
